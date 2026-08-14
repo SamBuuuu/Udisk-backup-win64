@@ -1,0 +1,14 @@
+# 编译产物(通过 GitHub Releases 分发)
+*.exe
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# 系统文件
+Thumbs.db
+Desktop.ini
